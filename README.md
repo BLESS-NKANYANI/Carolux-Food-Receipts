@@ -1,1 +1,0 @@
-# Carolux-Food-Receipts
